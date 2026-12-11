@@ -75,6 +75,6 @@ A free curriculum and product manual — modeling, access patterns, PartiQL vs S
 
 **[Get DynoTable](https://dynotable.com/download)**
 
-Free 30-day trial of the plan you pick, no credit card · then a free plan with no time limit. Free includes browsing, PartiQL SELECT, data, code, and schema exports, and MCP schema/item reads; paid seats add the SQL Workbench, Smart Tables, writes, and AI.
+Free 30-day trial of the plan you pick, no credit card · then a free plan with no time limit. Free includes browsing, PartiQL SELECT, data, code, and schema exports, and MCP schema/item reads; paid seats add the SQL Workbench, Smart Tables, writes, and AI. Individual is $9/month billed annually, or $199 once for a Lifetime license (1 person, 2 machines, all future updates).
 
 </div>
